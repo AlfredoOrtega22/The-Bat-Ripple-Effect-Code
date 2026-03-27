@@ -1,0 +1,15 @@
+# The Bat Ripple Effect — Code Repository
+
+R scripts for estimating the ecological and economic value of Australian grey headed flying foxes through pollination, seed dispersal, and forest recruitment services. 
+
+Ortega González, A., Possingham, H., Biggs, D. et al. The Bat Ripple case study shows ecological and economic contributions of grey headed flying foxes in Australia. Sci Rep 16, 8976 (2026). https://doi.org/10.1038/s41598-026-39042-0
+
+## Scripts
+
+- `01_pollination_economic_value.R` — Economic value of pollination services to the timber sector
+- `02_tree_recruitment_model.R` — Tree recruitment model integrating pollination and seed dispersal
+- `03_sensitivity_analysis.R` — Sensitivity analysis for the tree recruitment model
+
+## Author
+
+Alfredo Ortega González
